@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+.container {
+  width: 420px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+}
+
+input {
+
+  padding: 8px;
+  width: 250px;
+  border: 1px solid black;
+}
+
+button {
+  padding: 8px 12px;
+  background: #4CAF50;
+  border: none;
+  font-weight: bold;
+  border: black;
+  cursor: pointer;
+  margin-left: 30px;
+  border-radius: 20%;
+  border: 1px solid black;
+  white-space: nowrap;
+}
+
+.editbtn{
+  background-color: #eee;
+}
+
+li {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eee;
+  padding: 3px;
+  border-radius: 5px;
+  gap: 10px;
+}
+
+.deletebtn {
+
+  background-color: rgba(255, 0, 0, 0.788);
+  border-radius: 30%;
+}
+
+.btncss {
+  display: flex;
+  /* gap: 10px; */
+  flex-shrink: 0;
+
+
+}
+
+
+.tasktext {
+  
+  flex: 1;
+  word-break: break-word;
+}
+
+.completeddelet{
+  background-color: #eee;
+}
